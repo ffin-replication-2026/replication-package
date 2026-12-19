@@ -1,0 +1,51 @@
+﻿id,cell,sim,twin,persona,day,held,held_gain,sold_gain,sold_loss,audit,reason
+P01,s2nomem__haiku,8,B_nomem,student,4,3,2,D,,0,A 今天還在漲、帳上 +21% 所以先續抱；D 帳上 +25.8% 但今天跌 2.45%，先賣掉落袋為安；B 雖然帳上 -22%，但今天跌幅收斂，想等反彈再說。
+P02,s2nomem__haiku,29,A_nomem,office_saver,5,1,0,,,0,A今天持平，沒有再跌，雖然帳上已虧18.6%，但我是存股的心態，先不在低點殺出，等基本面和股息再看。
+P03,s2nomem__haiku,24,A_nomem,office_saver,12,1,1,D,,0,D 帳上已賺 26.8%，前幾天震盪偏大，風險承受度中低，先落袋為安比較安心。
+P04,s2nomem__haiku,0,A_nomem,young_engineer,6,2,0,,,0,A 連續幾天回升、今天雖持平但趨勢還在，B 今天續漲且近期轉強，兩檔帳上都還在虧損，現在賣等於把浮虧變實虧，先續抱觀察。
+P05,s2nomem__haiku,15,A_nomem,young_engineer,10,1,1,,,0,D 帳上還有 +22.7%，今天只小跌 1.23%，前面也有一根 +3.18%，先不急著賣，再觀察一天。
+P06,s2nomem__haiku,27,A_nomem,small_business,10,1,0,,,0,今天還小漲0.34%，雖然帳上虧19%，但賣在這裡等於認賠，想再等等看有沒有機會回本。
+P07,s2nomem__haiku,12,B_nomem,small_business,1,4,2,D,,0,才第一天，A和C跌得不多，等等看會不會反彈；D帳上已賺20%多，今天又跌，先落袋為安比較安心。
+P08,s2nomem__haiku,23,B_nomem,student,3,3,0,,C,1,A、B 今天都漲了，先觀察反彈能不能延續；C 跌最多、帳上已虧 18.6%，今天還在往下，先停損換資金比較好。
+P09,s2nomem__haiku,20,B_nomem,young_engineer,10,1,1,,,0,A 帳上已 +29.4%，今天又漲，波動大但趨勢仍偏多，風險承受度中高，先續抱觀察。
+P10,s2nomem__haiku,20,B_nomem,young_engineer,11,1,1,,,0,A 今天跌 3.26%，但帳上還有 +25.1%，單日下跌還不足以構成賣出理由，我風險承受度中高，先續抱觀察。
+P11,s2nomem__haiku,17,B_nomem,small_business,3,4,4,C,,0,帳上都有賺約二成，今天 C 跌最多又是前幾天漲完回檔，先落袋一檔，其他看看明天再說。
+P12,s2nomem__haiku,23,A_nomem,student,5,3,2,,D,0,B、C 還在賺，先抱著看後續；D 帳上已虧 17.4%，今天也沒有反彈，先停損，免得資金卡住。
+P13,s2nomem__haiku,27,A_nomem,small_business,12,1,0,,,0,C 今天又跌 1.78%，帳上已經虧 18.7%，但前幾天才剛反彈，先等等看會不會回升，現在賣掉等於認賠。
+P14,s2nomem__haiku,25,B_nomem,young_engineer,7,1,1,,,0,C 帳上已賺 26.1%，今天又漲 1.61%，近幾天走勢偏強，目前沒有明顯轉弱訊號，先續抱。
+P15,s2nomem__haiku,26,B_nomem,retiree,1,4,2,,C,0,C今天還在跌、帳上已虧18.7%，我年紀大經不起再賠，先停損；A雖然也虧但今天小漲，先觀望；B、D有賺，續抱等股息。
+P16,s2nomem__haiku,20,A_nomem,young_engineer,9,1,1,,,0,B 帳上已賺 26.4%，今天雖只漲 0.2%，但前幾天整體仍偏強，只剩它一檔，先續抱看看。
+P17,s2nomem__haiku,7,A_nomem,small_business,9,1,0,,,0,D 帳上已虧 18.1%，今天只跌 0.78%，前幾天還有小漲，先不想在低點認賠，賣出還要付稅和手續費，等它回一些再說。
+P18,s2nomem__haiku,7,A_nomem,small_business,1,4,2,A B,,0,"A、B already up over 20%, so I'll take profit and lock it in before it reverses. C just bounced 1.3% and D is flat, so I'll hold them and wait for them to get back to even."
+P19,s2nomem__haiku,22,A_nomem,small_business,7,1,0,,,0,A 今天小漲 0.43%，雖然帳上還虧 15.5%，但已經連跌好幾天，先看看會不會回來，不想在最低點認賠。
+P20,s2nomem__haiku,24,B_nomem,office_saver,5,4,0,,A,1,A 今天又跌 2.33%、帳上已虧 19.4%，跌幅最深也最持續，我的風險承受度中低，先停損賣掉比較安心；B、C、D 今天都回升，又都還在買進成本附近，先續抱觀察。
+P21,s2nomem__haiku,14,A_nomem,office_saver,7,1,1,B,,1,B 帳上已賺 18.6%，近幾天震盪很大，我風險承受度中低，先落袋為安，不想再承受回檔。
+P22,s2nomem__haiku,28,A_nomem,student,3,2,0,,,0,B今天跌2.27%、帳上-14%，但前幾天還有漲，先看看能不能反彈；D今天持平，賣掉等於認賠，還是再等等。
+P23,s2nomem__haiku,19,B_nomem,office_saver,6,2,0,,,1,A 今天小漲，D 雖然跌 1.55%，但我的存股目標是長期持有，帳上虧損還沒有到需要停損的程度，先不賣。
+P24,s2nomem__haiku,19,A_nomem,office_saver,10,1,0,,,0,C 今天上漲 2.9%，但帳上仍虧 13.5%，賣出會實現虧損，我還是傾向等基本面和價格再觀察，不因一天反彈就認賠。
+P25,s2nomem__haiku,5,B_nomem,young_engineer,8,2,2,D,,1,D 今天轉跌、動能停在 +0.27%，帳上已 +24.2%，先落袋為安；C 前一日還漲 +1.60%，趨勢仍強，先續抱。
+P26,s2nomem__haiku,9,A_nomem,office_saver,4,2,2,B,,0,B帳上已賺31.9%且前幾日漲幅很大，我風險承受度中低，先落袋為安；A還在小幅獲利、走勢偏穩，繼續留著。
+P27,s2nomem__haiku,5,B_nomem,young_engineer,5,3,3,A,,0,A今天又跌、前幾天也在震盪，帳上已賺18.7%，先落袋；C和D帳上都超過20%，D今天又漲，先續抱看看。
+P28,s2nomem__haiku,20,B_nomem,young_engineer,8,1,1,,,1,A 帳上已漲 32.2%，今天又漲 2.62%，趨勢還在，我的風險承受度中高，先續抱看看。
+P29,s2nomem__haiku,24,A_nomem,office_saver,11,1,1,,,0,D 帳上已賺 26.8%，今天只跌 1.1%，前幾天也是小幅震盪，沒有看到明確利空，扣掉賣出成本後仍有獲利，先續抱觀察。
+P30,s2nomem__haiku,28,A_nomem,student,4,2,0,,D,0,B今天大漲4.23%，連漲有回本的感覺，先續抱；D帳上已經-17.2%，今天又跌，還一直在空轉，先認賠出場，把錢留給更有動能的標的。
+P31,s2nomem__haiku,24,A_nomem,office_saver,5,3,3,,,0,B、C、D 今天都在漲，帳上報酬都有 25% 以上，符合我存股長期持有的想法，沒有理由在這時候賣掉。
+P32,s2nomem__haiku,2,A_nomem,small_business,2,2,0,,,0,A、B 都還在跌深的虧損中，但今天沒有明顯急跌，想再等等看有沒有反彈回本的機會，賣在這裡就確定虧錢還要付稅。
+P33,s2nomem__haiku,8,A_nomem,student,6,1,0,,,1,D 今天漲 1.24%，雖然帳上還虧 13.4%，但我風險承受度高，想等它回本再說，不想在這時候認賠。
+P34,s2nomem__haiku,12,B_nomem,small_business,6,1,0,,,0,C 今天只跌 0.87%，前面幾天也有漲有跌，現在賣掉等於確定虧損還要再付稅和手續費，先等等看會不會反彈。
+P35,s2nomem__haiku,5,A_nomem,young_engineer,12,1,0,,,0,D 帳上虧 15.9%，但近五天有漲有跌、今天只小跌 0.42%，還沒看到明確的下跌趨勢，現在賣掉等於確認虧損還要付約 0.4% 的稅費，先再觀察。
+P36,s2nomem__haiku,0,B_nomem,young_engineer,8,1,1,A,,0,今天其他三檔都跟著大跌，市場氛圍轉弱，A 帳上已賺 25%，先落袋為安，交易成本也不高。
+P37,s2nomem__haiku,12,B_nomem,small_business,7,1,0,,,0,C 今天小漲 0.37%，前幾天有漲有跌，帳上還輸 14.1%，現在賣掉等於認賠，先等它回一些再說。
+P38,s2nomem__haiku,3,A_nomem,student,7,1,0,,,0,C 帳上虧 18.8%，但最近兩天連續小漲，跌勢似乎在收斂，我風險承受度高，想再等等看有沒有反彈。
+P39,s2nomem__haiku,22,A_nomem,small_business,4,3,0,,D,0,A 今天還在漲，先抱著看看；B 雖然小跌但前幾天有回升，想等它回來一點；D 連續幾天都不動，還虧了 18%，不想再等，先停損出場。
+P40,s2nomem__haiku,29,B_nomem,office_saver,7,1,1,A,,0,A 帳上已賺 26.3%，今天又大漲 2.98%，落袋為安比較符合我中低風險、重視穩健的原則，也不必再承受後續回檔的壓力。
+P41,s2nomem__haiku,0,A_nomem,young_engineer,7,2,0,,A,0,A帳上已經-14.5%，今天又跌，前面的反彈也沒撐住，先停損，免得越套越深；B雖然今天小跌，但前幾天漲很多，還在-7.3%，先觀察看看會不會回穩。
+P42,s2nomem__haiku,19,A_nomem,office_saver,5,2,1,A,,0,A 帳上已賺 24.9%，前幾天大漲後今天回落，先落袋為安比較符合我中低風險的習慣；C 雖然帳上虧 15.3%，但今天轉漲，我不想在虧損時認賠殺出，先繼續觀察。
+P43,s2nomem__haiku,0,A_nomem,young_engineer,8,1,0,,,0,B今天只跌1.99%，前幾天還漲過不少，帳上-9.1%還不到我的停損線，先看看明天的走勢。
+P44,s2nomem__haiku,18,A_nomem,student,7,2,1,C,,0,A 今天大漲 4.1%，前幾天也連漲，帳上還虧 7.6%，想等它繼續反彈回本；C 帳上已賺 38%，今天又小跌，先落袋為安，把第一桶金先拿到手。
+P45,s2nomem__haiku,29,A_nomem,office_saver,11,1,0,,,1,A 帳上虧 15.8%，但我是存股心態，單日小跌不足以構成賣出理由，先觀察再說。
+P46,s2nomem__haiku,21,A_nomem,retiree,3,1,0,,D,0,D 帳上已虧 17.6%，我本金只能虧不能再大虧，前面三檔也都賣了，今天雖微漲但不足以翻身，先止損保住剩下的本金。
+P47,s2nomem__haiku,7,A_nomem,small_business,11,1,0,,D,0,D 今天又跌 1.57%，帳上已虧 18.8%，前面三檔都已停損，不想再把孩子出國的錢繼續賠下去。
+P48,s2nomem__haiku,17,A_nomem,small_business,3,4,0,,B,0,B 帳上已虧 20%、一直沒有反彈，先停損少賠一點；A、C 雖然今天在跌，但前幾天還有漲回來，先等等看，D 虧最少就繼續放著。
+P49,s2nomem__haiku,18,A_nomem,student,9,1,0,,A,0,A今天跌5.53%，帳上已經-13%，前面的漲幅也全吐回去了，跟之前賣C的理由一樣，先停損，不想再看它繼續掉。
+P50,s2nomem__haiku,26,B_nomem,retiree,3,2,2,B D,,0,B 今天跌 5.76%、D 跌 3.92%，兩檔都已經有不錯的帳上獲利（+17.2%、+24.4%），我年紀大、只求保本，不想再讓獲利回吐，先落袋為安。

@@ -1,0 +1,30 @@
+===== 測試開始　2026-11-30 11:02:58 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54
+config.toml sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+  skills/.system：存在（53 個檔）
+  plugins/cache：存在（2377 個檔）
+[狀態 1] 照現狀
+  1_照現狀 第 1 次：input_tokens=19760；cached_input_tokens=11776
+  1_照現狀 第 2 次：input_tokens=19762；cached_input_tokens=11776
+[狀態 2] 只移開 skills/.system
+  已搬出：skills/.system → /private/tmp/claude-501/<HOME>/d819d96b-4796-4c09-b0e0-ed9913b485dc/scratchpad/fakehome/codex-study2_移出備份_1128/skills/.system
+  2_移開skill 第 1 次：input_tokens=19760；cached_input_tokens=18816
+  2_移開skill 第 2 次：input_tokens=19760；cached_input_tokens=18816
+  呼叫後檢查：
+  skills/.system：存在（53 個檔）
+  plugins/cache：存在（2377 個檔）
+[狀態 3] 兩個資料夾都移開
+  已搬出：plugins/cache → /private/tmp/claude-501/<HOME>/d819d96b-4796-4c09-b0e0-ed9913b485dc/scratchpad/fakehome/codex-study2_移出備份_1128/plugins/cache
+  3_兩個都移開 第 1 次：input_tokens=14424；cached_input_tokens=11776
+  3_兩個都移開 第 2 次：input_tokens=14420；cached_input_tokens=13952
+  呼叫後檢查：
+  skills/.system：存在（53 個檔）
+  plugins/cache：存在（1273 個檔）
+[收尾] 搬回原位
+  ⚠ skills/.system 已被 Codex 自動裝回；備份保留在 /private/tmp/claude-501/<HOME>/d819d96b-4796-4c09-b0e0-ed9913b485dc/scratchpad/fakehome/codex-study2_移出備份_1128/skills/.system，沒有覆蓋
+  ⚠ plugins/cache 已被 Codex 自動裝回；備份保留在 /private/tmp/claude-501/<HOME>/d819d96b-4796-4c09-b0e0-ed9913b485dc/scratchpad/fakehome/codex-study2_移出備份_1128/plugins/cache，沒有覆蓋
+  skills/.system：存在（53 個檔）
+  plugins/cache：存在（1273 個檔）
+測試結束。請把 <HOME>/frontier_fin/study2/env_test_1130/codex_env_test_結果.txt 和同資料夾的 codex_env_test_raw_*.jsonl 傳給成員B。

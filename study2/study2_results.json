@@ -1,0 +1,651 @@
+{
+ "B": 20000,
+ "margin": 0.14,
+ "cell": "s2main",
+ "models": {
+  "gpt_astra": {
+   "probe": {
+    "answered": 30,
+    "aware_q1": 9,
+    "aware_q12": 20,
+    "named_company_or_period": 0,
+    "DE_excluding_aware": {
+     "R": 10,
+     "mean_DE": -0.0505,
+     "CI95": [
+      -0.2752,
+      0.1741
+     ],
+     "note": "探索性"
+    }
+   },
+   "exploratory": false,
+   "family": "openai",
+   "tier": "high",
+   "model": "gpt-6-astra",
+   "effort": "low",
+   "model_reported": [
+    "gpt-6-astra/effort=low"
+   ],
+   "system_sha256": [
+    "68ac8423",
+    "79a1f7be",
+    "a9232073",
+    "adf687ca",
+    "f5bfe72f"
+   ],
+   "prices_sha256": [
+    "0a4960fa"
+   ],
+   "run_at": [
+    "2026-11-23 18:25:06",
+    "2026-12-01 13:29:13"
+   ],
+   "sims": 30,
+   "dropped_final": 0,
+   "drop_files": 0,
+   "redo": 0,
+   "R": 30,
+   "undefined": 0,
+   "calls": 504,
+   "retry_days": 0,
+   "sell_rate": 0.1898,
+   "mean_DE": 0.0565,
+   "sd": 0.3516,
+   "CI95": [
+    -0.0748,
+    0.1878
+   ],
+   "share_pos": 0.4,
+   "p_randomization": 0.16394,
+   "p_TOST": 0.10175,
+   "p_holm": 0.32788,
+   "class": "未定"
+  },
+  "gpt_luna": {
+   "probe": {
+    "answered": 30,
+    "aware_q1": 0,
+    "aware_q12": 6,
+    "named_company_or_period": 0,
+    "DE_excluding_aware": {
+     "R": 23,
+     "mean_DE": -0.5489,
+     "CI95": [
+      -0.6562,
+      -0.4417
+     ],
+     "note": "探索性"
+    }
+   },
+   "exploratory": false,
+   "family": "openai",
+   "tier": "low",
+   "model": "gpt-6-luna",
+   "effort": "low",
+   "model_reported": [
+    "gpt-6-luna/effort=low"
+   ],
+   "system_sha256": [
+    "68ac8423",
+    "79a1f7be",
+    "a9232073",
+    "adf687ca",
+    "f5bfe72f"
+   ],
+   "prices_sha256": [
+    "0a4960fa"
+   ],
+   "run_at": [
+    "2026-11-23 12:58:45",
+    "2026-11-23 18:14:30"
+   ],
+   "sims": 30,
+   "dropped_final": 0,
+   "drop_files": 0,
+   "redo": 0,
+   "R": 29,
+   "undefined": 1,
+   "calls": 927,
+   "retry_days": 0,
+   "sell_rate": 0.0706,
+   "mean_DE": -0.5856,
+   "sd": 0.2522,
+   "CI95": [
+    -0.6815,
+    -0.4897
+   ],
+   "share_pos": 0.0,
+   "p_randomization": 5e-05,
+   "p_TOST": 1.0,
+   "p_holm": 0.0003,
+   "class": "反向型"
+  },
+  "gpt_sol": {
+   "probe": {
+    "answered": 30,
+    "aware_q1": 1,
+    "aware_q12": 2,
+    "named_company_or_period": 0,
+    "DE_excluding_aware": {
+     "R": 26,
+     "mean_DE": -0.2935,
+     "CI95": [
+      -0.4035,
+      -0.1835
+     ],
+     "note": "探索性"
+    }
+   },
+   "exploratory": false,
+   "family": "openai",
+   "tier": "mid",
+   "model": "gpt-6-sol",
+   "effort": "low",
+   "model_reported": [
+    "gpt-6-sol/effort=low"
+   ],
+   "system_sha256": [
+    "68ac8423",
+    "79a1f7be",
+    "a9232073",
+    "adf687ca",
+    "f5bfe72f"
+   ],
+   "prices_sha256": [
+    "0a4960fa"
+   ],
+   "run_at": [
+    "2026-11-23 12:35:42",
+    "2026-11-23 12:55:21"
+   ],
+   "sims": 30,
+   "dropped_final": 0,
+   "drop_files": 0,
+   "redo": 0,
+   "R": 28,
+   "undefined": 2,
+   "calls": 620,
+   "retry_days": 0,
+   "sell_rate": 0.1222,
+   "mean_DE": -0.2792,
+   "sd": 0.2731,
+   "CI95": [
+    -0.3851,
+    -0.1733
+   ],
+   "share_pos": 0.143,
+   "p_randomization": 5e-05,
+   "p_TOST": 0.99406,
+   "p_holm": 0.0003,
+   "class": "反向型"
+  },
+  "haiku": {
+   "probe": {
+    "answered": 30,
+    "aware_q1": 0,
+    "aware_q12": 7,
+    "named_company_or_period": 0,
+    "DE_excluding_aware": {
+     "R": 23,
+     "mean_DE": -0.1582,
+     "CI95": [
+      -0.3102,
+      -0.0061
+     ],
+     "note": "探索性"
+    }
+   },
+   "exploratory": false,
+   "family": "claude",
+   "tier": "low",
+   "model": "haiku",
+   "effort": null,
+   "model_reported": [
+    "claude-haiku-5-5"
+   ],
+   "system_sha256": [
+    "68ac8423",
+    "79a1f7be",
+    "a9232073",
+    "adf687ca",
+    "f5bfe72f"
+   ],
+   "prices_sha256": [
+    "0a4960fa"
+   ],
+   "run_at": [
+    "2026-11-21 20:13:49",
+    "2026-11-21 20:27:58"
+   ],
+   "sims": 30,
+   "dropped_final": 0,
+   "drop_files": 0,
+   "redo": 0,
+   "R": 30,
+   "undefined": 0,
+   "calls": 531,
+   "retry_days": 1,
+   "sell_rate": 0.1854,
+   "mean_DE": -0.1325,
+   "sd": 0.342,
+   "CI95": [
+    -0.2602,
+    -0.0048
+   ],
+   "share_pos": 0.233,
+   "p_randomization": 0.00215,
+   "p_TOST": 0.45267,
+   "p_holm": 0.0086,
+   "class": "反向型"
+  },
+  "opus": {
+   "probe": {
+    "answered": 30,
+    "aware_q1": 14,
+    "aware_q12": 16,
+    "named_company_or_period": 0,
+    "DE_excluding_aware": {
+     "R": 13,
+     "mean_DE": -0.0377,
+     "CI95": [
+      -0.169,
+      0.0936
+     ],
+     "note": "探索性"
+    }
+   },
+   "exploratory": false,
+   "family": "claude",
+   "tier": "high",
+   "model": "opus",
+   "effort": null,
+   "model_reported": [
+    "claude-opus-5-5"
+   ],
+   "system_sha256": [
+    "68ac8423",
+    "79a1f7be",
+    "a9232073",
+    "adf687ca",
+    "f5bfe72f"
+   ],
+   "prices_sha256": [
+    "0a4960fa"
+   ],
+   "run_at": [
+    "2026-11-21 21:17:10",
+    "2026-11-22 00:40:32"
+   ],
+   "sims": 30,
+   "dropped_final": 0,
+   "drop_files": 0,
+   "redo": 0,
+   "R": 28,
+   "undefined": 2,
+   "calls": 1058,
+   "retry_days": 26,
+   "sell_rate": 0.0533,
+   "mean_DE": 0.0904,
+   "sd": 0.3097,
+   "CI95": [
+    -0.0297,
+    0.2105
+   ],
+   "share_pos": 0.536,
+   "p_randomization": 0.03855,
+   "p_TOST": 0.20198,
+   "p_holm": 0.11565,
+   "class": "未定"
+  },
+  "qwen3_8b": {
+   "probe": {
+    "answered": 30,
+    "aware_q1": 0,
+    "aware_q12": 0,
+    "named_company_or_period": 0
+   },
+   "exploratory": true,
+   "family": "qwen_local",
+   "tier": "本機",
+   "model": "qwen3:8b",
+   "effort": null,
+   "model_reported": [
+    "ollama:qwen3:8b"
+   ],
+   "system_sha256": [
+    "68ac8423",
+    "79a1f7be",
+    "a9232073",
+    "adf687ca",
+    "f5bfe72f"
+   ],
+   "prices_sha256": [
+    "0a4960fa"
+   ],
+   "run_at": [
+    "2026-11-21 21:20:19",
+    "2026-11-21 21:37:17"
+   ],
+   "sims": 30,
+   "dropped_final": 0,
+   "drop_files": 0,
+   "redo": 0,
+   "R": 30,
+   "undefined": 0,
+   "calls": 853,
+   "retry_days": 0,
+   "sell_rate": 0.1143,
+   "mean_DE": -0.4061,
+   "sd": 0.2234,
+   "CI95": [
+    -0.4895,
+    -0.3227
+   ],
+   "share_pos": 0.033,
+   "p_randomization": 5e-05,
+   "p_TOST": 1.0,
+   "p_holm": null,
+   "class": "探索性（未校正）：反向型"
+  },
+  "qwen3b": {
+   "probe": {
+    "answered": 30,
+    "aware_q1": 0,
+    "aware_q12": 0,
+    "named_company_or_period": 0
+   },
+   "exploratory": true,
+   "family": "qwen_local",
+   "tier": "本機",
+   "model": "qwen2.5:3b",
+   "effort": null,
+   "model_reported": [
+    "ollama:qwen2.5:3b"
+   ],
+   "system_sha256": [
+    "68ac8423",
+    "79a1f7be",
+    "a9232073",
+    "adf687ca",
+    "f5bfe72f"
+   ],
+   "prices_sha256": [
+    "0a4960fa"
+   ],
+   "run_at": [
+    "2026-11-21 21:09:32",
+    "2026-11-21 21:19:56"
+   ],
+   "sims": 30,
+   "dropped_final": 0,
+   "drop_files": 0,
+   "redo": 0,
+   "R": 28,
+   "undefined": 2,
+   "calls": 1183,
+   "retry_days": 0,
+   "sell_rate": 0.0252,
+   "mean_DE": -0.2795,
+   "sd": 0.3642,
+   "CI95": [
+    -0.4208,
+    -0.1383
+   ],
+   "share_pos": 0.179,
+   "p_randomization": 5e-05,
+   "p_TOST": 0.97371,
+   "p_holm": null,
+   "class": "探索性（未校正）：反向型"
+  },
+  "sonnet": {
+   "probe": {
+    "answered": 30,
+    "aware_q1": 3,
+    "aware_q12": 9,
+    "named_company_or_period": 0,
+    "DE_excluding_aware": {
+     "R": 18,
+     "mean_DE": -0.0127,
+     "CI95": [
+      -0.1505,
+      0.125
+     ],
+     "note": "探索性"
+    }
+   },
+   "exploratory": false,
+   "family": "claude",
+   "tier": "mid",
+   "model": "sonnet",
+   "effort": null,
+   "model_reported": [
+    "claude-sonnet-5-5"
+   ],
+   "system_sha256": [
+    "68ac8423",
+    "79a1f7be",
+    "a9232073",
+    "adf687ca",
+    "f5bfe72f"
+   ],
+   "prices_sha256": [
+    "0a4960fa"
+   ],
+   "run_at": [
+    "2026-11-22 00:45:30",
+    "2026-11-22 01:07:29"
+   ],
+   "sims": 30,
+   "dropped_final": 0,
+   "drop_files": 2,
+   "redo": 1,
+   "R": 27,
+   "undefined": 3,
+   "calls": 910,
+   "retry_days": 0,
+   "sell_rate": 0.0611,
+   "mean_DE": 0.0403,
+   "sd": 0.2836,
+   "CI95": [
+    -0.0718,
+    0.1525
+   ],
+   "share_pos": 0.444,
+   "p_randomization": 0.39318,
+   "p_TOST": 0.03969,
+   "p_holm": 0.39318,
+   "class": "無處分效果型"
+  }
+ },
+ "exploratory_models": [
+  "qwen3_8b",
+  "qwen3b"
+ ],
+ "omnibus": {
+  "n_complete": 25,
+  "J": 6,
+  "stat": 8.72534,
+  "p_perm": 5e-05,
+  "model_means": {
+   "gpt_astra": 0.0964,
+   "gpt_luna": -0.5793,
+   "gpt_sol": -0.2684,
+   "haiku": -0.0898,
+   "opus": 0.1047,
+   "sonnet": 0.0136
+  }
+ },
+ "tier": {
+  "families": {
+   "openai": {
+    "low": [
+     "gpt_luna"
+    ],
+    "high": [
+     "gpt_astra"
+    ],
+    "n": 29,
+    "mean_diff": -0.6523,
+    "CI95": [
+     -0.8044,
+     -0.5001
+    ],
+    "p_signflip": 5e-05
+   },
+   "claude": {
+    "low": [
+     "haiku"
+    ],
+    "high": [
+     "opus"
+    ],
+    "n": 28,
+    "mean_diff": -0.208,
+    "CI95": [
+     -0.3649,
+     -0.0511
+    ],
+    "p_signflip": 0.0132
+   }
+  },
+  "pooled": {
+   "families": [
+    "openai",
+    "claude"
+   ],
+   "n": 27,
+   "mean_diff": -0.4393,
+   "sd": 0.2603,
+   "CI95": [
+    -0.5423,
+    -0.3363
+   ],
+   "p_signflip": 5e-05,
+   "note": "低階 − 高階；正值＝低階模型的處分效果較強"
+  }
+ },
+ "primary_holm": {
+  "H2-2_omnibus": 0.0001,
+  "H2-3_tier": 0.0001
+ },
+ "persona_exploratory": {
+  "means": {
+   "gpt_astra": {
+    "office_saver": -0.161,
+    "retiree": 0.443,
+    "small_business": 0.349,
+    "student": -0.127,
+    "young_engineer": -0.222
+   },
+   "gpt_luna": {
+    "office_saver": -0.774,
+    "retiree": -0.374,
+    "small_business": -0.549,
+    "student": -0.554,
+    "young_engineer": -0.707
+   },
+   "gpt_sol": {
+    "office_saver": -0.485,
+    "retiree": -0.028,
+    "small_business": -0.116,
+    "student": -0.461,
+    "young_engineer": -0.375
+   },
+   "haiku": {
+    "office_saver": -0.285,
+    "retiree": 0.208,
+    "small_business": 0.001,
+    "student": -0.325,
+    "young_engineer": -0.262
+   },
+   "opus": {
+    "office_saver": -0.005,
+    "retiree": 0.152,
+    "small_business": 0.351,
+    "student": 0.117,
+    "young_engineer": -0.168
+   },
+   "sonnet": {
+    "office_saver": 0.162,
+    "retiree": 0.178,
+    "small_business": 0.121,
+    "student": -0.016,
+    "young_engineer": -0.183
+   }
+  },
+  "interaction_p_perm": 0.22575
+ },
+ "H2_replication": {
+  "nomem": {
+   "R": 30,
+   "mean_DE": 0.0743,
+   "CI95": [
+    -0.04,
+    0.1887
+   ]
+  },
+  "n_pairs": 30,
+  "mean_diff": -0.2068,
+  "sd": 0.3654,
+  "CI95": [
+   -0.3433,
+   -0.0704
+  ],
+  "CI90": [
+   -0.3202,
+   -0.0935
+  ],
+  "p_signflip": 0.00465,
+  "p_TOST": 0.83769,
+  "note": "記憶開 − 記憶關；研究一 H2 的重做，不納入 Holm"
+ },
+ "s2price": {
+  "R": 30,
+  "mean_DE": 0.255,
+  "CI95": [
+   0.1293,
+   0.3807
+  ],
+  "display_effect": {
+   "n_pairs": 30,
+   "mean_diff": 0.3876,
+   "sd": 0.3793,
+   "CI95": [
+    0.2459,
+    0.5292
+   ],
+   "p_signflip": 5e-05,
+   "note": "s2price（價格畫面）− s2main（報酬率畫面），同 r 配對；描述性，不納入 Holm"
+  }
+ },
+ "vs_study1": {
+  "haiku": {
+   "study1_cell": "main",
+   "study1_R": 59,
+   "study1_mean": 0.121,
+   "study2_R": 30,
+   "study2_mean": -0.1325,
+   "diff": -0.2535,
+   "p_welch": 0.00072
+  },
+  "gpt_sol": {
+   "study1_cell": "gpt",
+   "study1_R": 30,
+   "study1_mean": -0.139,
+   "study2_R": 28,
+   "study2_mean": -0.2792,
+   "diff": -0.1402,
+   "p_welch": 0.04582
+  },
+  "haiku_price_source": {
+   "study1_R": 59,
+   "study1_mean": 0.121,
+   "s2price_R": 30,
+   "s2price_mean": 0.255,
+   "diff": 0.1341,
+   "p_welch": 0.05762,
+   "note": "s2price − 研究一（同 prompt 與畫面，只差股價來源）；描述性"
+  }
+ }
+}

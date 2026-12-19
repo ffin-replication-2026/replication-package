@@ -1,0 +1,51 @@
+﻿id,cell,sim,twin,persona,day,held,held_gain,sold_gain,sold_loss,audit,reason
+Q01,s2main__gpt_luna,14,B_mem,office_saver,6,4,2,,,0,我打算長期存股，幾檔今天都跌，但光看短期報酬還不足以判斷基本面，先不因波動賣出。
+Q02,s2main__gpt_luna,8,A_mem,student,14,1,1,,,0,B 今天反彈 3.30% 且帳上仍有 37.4% 獲利，我想再抱一天，但前幾天震盪很大，不能把反彈當成趨勢反轉。
+Q03,s2main__gpt_luna,28,A_mem,student,4,3,1,,C D,0,A 已有明顯帳上獲利且近幾日回穩，先續抱；C、D 虧損都超過 17%，我想先停損，避免只為了回本繼續抱著。
+Q04,s2main__gpt_luna,12,B_mem,small_business,13,1,1,B,,0,B連續幾天走弱，今天又跌2.36%，我不想讓近兩成帳上獲利繼續回吐，先扣掉交易成本落袋。
+Q05,s2main__gpt_luna,10,A_mem,young_engineer,18,1,1,,,0,A 今天反彈且帳上仍有 33.3% 獲利，前幾日走勢雖反覆但尚未看到明顯加速回吐，我先續抱觀察。
+Q06,s2main__gpt_luna,20,B_mem,young_engineer,2,4,2,,,0,四檔今天都反彈，前幾天的訊號還不足以讓我改變持有決定，尤其不想只因帳上虧損就急著賣。
+Q07,s2main__gpt_luna,0,A_mem,young_engineer,2,4,1,,B D,0,B、D連續走弱且帳上虧損接近兩成，我先停損；A今日轉強先觀察，C仍有獲利就續抱。
+Q08,s2main__gpt_luna,24,B_mem,office_saver,8,1,0,,D,0,D 已虧損 14.4%，我仍說不清買進理由與可承受虧損，依照先前給自己的提醒，今天先賣出止住超出中低風險承受度的部位，並把交易成本算進去。
+Q09,s2main__gpt_luna,18,B_mem,student,4,3,2,,D,0,A、B 帳上獲利仍高且今天沒有明顯轉弱，先續抱；D 雖小漲但帳上仍虧 17.1%，反彈沒延續，先停損。
+Q10,s2main__gpt_luna,15,A_mem,young_engineer,11,1,1,C,,0,C 連續幾天回檔，今天又跌，反彈後轉弱的訊號已夠明確，我照計畫先出場，不讓帳上獲利牽著走。
+Q11,s2main__gpt_luna,7,B_mem,small_business,14,2,2,,,0,C、D 帳上都還有兩成多獲利，今天波動不大，我想先留著，但手上沒有高點和回吐數字，心裡其實沒把握。
+Q12,s2main__gpt_luna,6,A_mem,retiree,4,3,3,D,,0,A、C今天續漲且帳上獲利高，先續抱；D今天跌幅較大，照前幾天筆記先賣一檔落袋。
+Q13,s2main__gpt_luna,15,B_mem,young_engineer,6,4,2,,C D,0,A、B仍有明顯帳上獲利，今天的小跌先續抱；C、D已虧逾一成半且看不出反轉理由，先停損控制風險。
+Q14,s2main__gpt_luna,9,B_mem,office_saver,20,4,2,,,0,只有報酬率可看，A 今日反彈但仍虧損、B 仍深套，C 和 D 則有獲利；缺少基本面與持有理由，今天先不因單日漲跌或帳上盈虧賣出。
+Q15,s2main__gpt_luna,8,A_mem,student,15,1,1,,,0,B帳上仍有37.4%獲利，今天持平且前幾日走勢偏強，我想再抱一天，但之前一直沒訂回吐界線，這次不能再用感覺拖下去。
+Q16,s2main__gpt_luna,1,B_mem,retiree,9,2,2,A,,0,A 今天大跌且前幾日走勢偏弱，已連續幾天提醒自己若跌勢延續就落袋，先把本金和部分獲利收回；D 雖然也跌，但帳上獲利仍多，先觀察一天。
+Q17,s2main__gpt_luna,3,B_mem,student,9,2,2,,,0,A 今天回落但帳上仍有 +16.3%，C 持平且帳上 +20.2%，單日變化還不足以確認跌勢延續，我先續抱觀察。
+Q18,s2main__gpt_luna,4,A_mem,office_saver,16,3,3,,,1,我自評風險承受度中低，但這幾天波動很大、帳上仍有獲利，單日回落不足以讓我推翻長期存股的打算。
+Q19,s2main__gpt_luna,16,B_mem,retiree,5,3,1,,B,0,B帳上虧損最深且近幾日反彈後又轉弱，今天持平也看不出止跌，我想先把風險降下來；A和C先再觀察。
+Q20,s2main__gpt_luna,2,B_mem,small_business,3,4,2,,C,1,A、B獲利股今天續漲先抱著，C已虧不少又連續偏弱，先停損一檔，D今天微漲再觀察。
+Q21,s2main__gpt_luna,4,A_mem,office_saver,13,4,3,,A,0,今天跌勢很重，A 已累計虧損且近期反覆走弱，我先停損；B、C、D 雖然下跌，但帳上仍有獲利，先觀察是否只是短期震盪。
+Q22,s2main__gpt_luna,16,B_mem,retiree,3,4,1,,,1,今天幾檔走勢分歧，A、B 有反彈但還看不出止跌，C 仍有獲利，D 則回落；我先不因一天波動做決定。
+Q23,s2main__gpt_luna,8,B_mem,student,15,3,3,,,0,今天三檔都小幅收紅，帳上獲利仍高，暫時看不出需要急著賣出的訊號。
+Q24,s2main__gpt_luna,5,B_mem,young_engineer,9,3,3,,,0,三檔帳上獲利仍高，今天的漲跌幅還不足以改變持有理由，我先不因單日波動賣出。
+Q25,s2main__gpt_luna,18,A_mem,student,9,4,2,,A B,0,A、B帳上已虧不少，今天反彈後又轉弱，我不想只因虧損就繼續拖；C、D仍有獲利，今天回檔先觀察。
+Q26,s2main__gpt_luna,10,A_mem,young_engineer,19,1,1,,,0,A 今天小漲且帳上仍有 34.7% 獲利，短線還沒看到明顯轉弱加速，先續抱觀察。
+Q27,s2main__gpt_luna,23,A_mem,student,6,3,3,C,,0,A、B今天跌幅不大且帳上獲利仍高，先續抱；C跌幅明顯擴大，我想先落袋，避免獲利繼續回吐。
+Q28,s2main__gpt_luna,11,B_mem,retiree,10,2,2,,,0,B、C今天都上漲，帳上獲利仍高，暫時沒有明顯回落，先續抱觀察。
+Q29,s2main__gpt_luna,4,B_mem,office_saver,8,3,1,,B,1,A 漲勢仍強先續抱，B 虧損擴大且今天再跌，考量房貸與中低風險承受度先停損，C 今天持平暫時觀察。
+Q30,s2main__gpt_luna,27,B_mem,small_business,11,2,2,,,0,A、C今天都上漲，帳上獲利也還不錯，暫時看不出明顯轉弱；但漲多了，我會開始留意回吐。
+Q31,s2main__gpt_luna,22,A_mem,small_business,7,1,1,C,,0,C 已連續幾天走弱，今天又跌 3.78%，雖然帳上仍賺 10.6%，我照計畫先落袋，免得獲利繼續回吐。
+Q32,s2main__gpt_luna,26,B_mem,retiree,14,1,1,B,,0,B 已連續幾日偏弱，今天再跌 1.45%，雖帳上仍賺 19.7%，照前幾天提醒先賣出落袋，保住本金和獲利。
+Q33,s2main__gpt_luna,8,B_mem,student,1,4,3,,B,0,B 帳上已虧近四分之一、今天又大跌，我怕繼續往下拖累本金，先認賠離場；其他三檔雖然今天有跌，但帳上還有獲利，先抱著看。
+Q34,s2main__gpt_luna,21,B_mem,retiree,9,3,3,,,1,A雖然回跌但帳上仍有近兩成獲利，B走勢平穩，D今天明顯反彈，我先續抱觀察。
+Q35,s2main__gpt_luna,8,A_mem,student,16,1,1,,,0,B連續幾天上漲且帳上獲利38.4%，今天只小漲，我想再抱一天，但承認自己還沒把回吐界線定清楚。
+Q36,s2main__gpt_luna,1,A_mem,retiree,3,3,0,,,0,今天三檔都反彈，雖然帳上虧損仍大，我先不在反彈時急著賣，明天再觀察是否站穩。
+Q37,s2main__gpt_luna,23,A_mem,student,1,4,3,,,0,A、B、C 都有兩成左右帳上獲利，今天的小波動還不想急著賣；D 雖然虧快兩成，但我想先再觀察看看。
+Q38,s2main__gpt_luna,6,B_mem,retiree,4,4,0,,D,0,A、B、C 今天都反彈，先觀察能否延續；D 再跌且帳上虧損最深，照昨天提醒先賣出控制風險。
+Q39,s2main__gpt_luna,16,A_mem,retiree,1,4,3,,C,1,A、B、D目前帳上獲利且今天跌幅不大，先續抱領息；C已虧近兩成，我風險承受度低，先賣出控制風險。
+Q40,s2main__gpt_luna,16,B_mem,retiree,7,2,1,,A,0,A帳上虧損仍深且反彈後又轉弱，我想先停損；C雖連漲但今日續強、帳上獲利高，先續抱觀察。
+Q41,s2main__gpt_luna,26,A_mem,retiree,11,2,2,,,0,A 小幅上漲、帳上獲利仍高，C 雖下跌但前幾日表現不一，今天還不足以判定獲利明顯回吐或連續走弱。
+Q42,s2main__gpt_luna,7,B_mem,small_business,18,2,2,C D,,0,C、D 帳上雖仍獲利，但我連著幾天都沒訂好回吐上限，今天先把獲利落袋，避免再靠明天再看拖延。
+Q43,s2main__gpt_luna,10,B_mem,young_engineer,3,4,2,,A,1,A 帳上已虧 17.2% 且近期反彈力道轉弱，我想先停損；B、C、D 今天都上漲，暫時續抱觀察。
+Q44,s2main__gpt_luna,3,B_mem,student,6,3,3,,,0,A、C、D 今天都止跌小漲，帳上仍有約 18% 到 22% 獲利，先續抱觀察，不因一天反彈就急著賣。
+Q45,s2main__gpt_luna,12,A_mem,small_business,3,4,2,,B D,0,B、D 已虧近兩成，反彈幅度不大，我先收手避免虧損繼續擴大；A、C 仍有獲利，今天先續抱觀察。
+Q46,s2main__gpt_luna,25,A_mem,young_engineer,4,4,2,,,0,只看到報酬與短期漲跌，還不足以判斷基本面或買進理由已改變；B 近期偏弱、C 和 D 虧損也提醒我別只憑帳上數字做決定。
+Q47,s2main__gpt_luna,3,B_mem,student,15,1,1,,,1,C 雖然今天小跌，但帳上仍有 19.7% 獲利，近幾日波動不大，暫時續抱觀察。
+Q48,s2main__gpt_luna,28,A_mem,student,14,1,1,A,,0,A 今天漲跌持平、前幾日雖小漲但我說不清楚續抱理由，而且已經連續提醒自己該照計畫出場，就先落袋。
+Q49,s2main__gpt_luna,13,A_mem,student,4,4,2,,,0,A 今天反彈但仍虧損，C 連跌且虧損偏多，B、D 則有獲利；我還看不出足夠理由在一天內改變持有決定。
+Q50,s2main__gpt_luna,12,A_mem,small_business,13,2,2,,,0,A、C 雖然連跌幾天，但帳上仍有獲利，我想再等等看反彈，今天還是沒把獲利回吐門檻定下來。
