@@ -1,0 +1,51 @@
+{
+ "mem": {
+  "R": 59,
+  "undefined": 1,
+  "mean_DE": 0.121,
+  "sd": 0.237,
+  "CI95": [
+   0.059,
+   0.183
+  ],
+  "p_randomization": 0.0001,
+  "share_DE_pos": 0.47
+ },
+ "nomem": {
+  "R": 60,
+  "undefined": 0,
+  "mean_DE": 0.183,
+  "sd": 0.309,
+  "CI95": [
+   0.103,
+   0.263
+  ],
+  "p_randomization": 0.0001,
+  "share_DE_pos": 0.5
+ },
+ "H1_pooled": {
+  "R": 59,
+  "mean_DE": 0.153,
+  "sd": 0.226,
+  "CI95": [
+   0.094,
+   0.212
+  ],
+  "p_randomization": 0.0001,
+  "share_DE_pos": 0.63
+ },
+ "H2_paired": {
+  "R": 59,
+  "mean_diff": -0.063,
+  "sd": 0.319,
+  "CI95": [
+   -0.147,
+   0.02
+  ],
+  "p_signflip": 0.1375,
+  "TOST_margin": 0.14,
+  "p_TOST": 0.0344
+ },
+ "retry_rate": 0.0,
+ "drop_rate": 0.0
+}

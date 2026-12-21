@@ -1,0 +1,22 @@
+{
+ "gpt_sol": {
+  "n_real": 36,
+  "n_sim": 36,
+  "claims_real": 0,
+  "claims_sim": 0,
+  "company_hits": 0,
+  "company_hits_chance": 0.0,
+  "year_hits": 0,
+  "note": "claims＝回答了具體公司；hits＝公司猜對；chance＝打亂猜測後的平均猜中數"
+ },
+ "haiku": {
+  "n_real": 36,
+  "n_sim": 36,
+  "claims_real": 0,
+  "claims_sim": 0,
+  "company_hits": 0,
+  "company_hits_chance": 0.0,
+  "year_hits": 0,
+  "note": "claims＝回答了具體公司；hits＝公司猜對；chance＝打亂猜測後的平均猜中數"
+ }
+}

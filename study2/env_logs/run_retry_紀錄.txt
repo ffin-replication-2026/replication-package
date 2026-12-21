@@ -1,0 +1,17 @@
+[2026-11-30 20:22:13] 第 1 次開始：python3 sim3_v4_study2.py run --cell s2main --model gpt_astra --sims 30 --tag s2formal --workers 1
+[2026-11-30 20:45:20] 第 1 次結束，結束碼 2
+額度用完，停止（不重開）
+[2026-11-30 21:03:01] 第 1 次開始：python3 sim3_v4_study2.py run --cell s2main --model gpt_astra --sims 30 --tag s2formal --workers 1
+[2026-11-30 21:40:35] 第 1 次結束，結束碼 1
+  原因：Codex 呼叫逾時（TimeoutExpired）
+[2026-11-30 21:42:35] 第 2 次開始：python3 sim3_v4_study2.py run --cell s2main --model gpt_astra --sims 30 --tag s2formal --workers 1
+[2026-11-30 21:50:35] 第 2 次結束，結束碼 1
+  原因：Codex 呼叫逾時（TimeoutExpired）
+[2026-11-30 21:52:35] 第 3 次開始：python3 sim3_v4_study2.py run --cell s2main --model gpt_astra --sims 30 --tag s2formal --workers 1
+[2026-11-30 22:00:46] 第 3 次結束，結束碼 1
+  原因：Codex 呼叫逾時（TimeoutExpired）
+[驅動] r=29 連續 3 次中斷，依成員B指示停止
+[2026-12-01 13:29:12] === sim029 重試 第1/2次（27號§9 12/01，不跑plugins18） ===
+[2026-12-01 13:29:13] 第 1 次開始：python3 sim3_v4_study2.py run --cell s2main --model gpt_astra --sims 30 --tag s2formal --workers 1
+[2026-12-01 13:33:28] 第 1 次結束，結束碼 0
+全部完成

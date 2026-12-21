@@ -1,0 +1,141 @@
+===== 換回前　2026-11-30 16:35:39 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：843 個檔；第一層 1 項；指紋 fec1157d98da8361
+plugins/cache/openai-curated-remote 底下的外掛：3 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+11/28 備份：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+原本的 plugins/cache 已搬到 <HOME>/codex-study2_被換下_1130_1635/plugins/cache（沒有刪除）
+===== 換回後　2026-11-30 16:35:41 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+換回後的指紋應與上面「11/28 備份」那行相同
+===== 檢查　2026-11-30 17:11:26 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-11-30 17:47:10 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-11-30 20:22:12 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-11-30 20:45:35 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-11-30 21:03:00 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-11-30 22:01:05 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-11-30 22:30:51 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-11-30 22:31:01 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-11-30 23:44:47 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-12-01 02:05:00 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2377 個檔；第一層 1 項；指紋 049cabef38e44004
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-12-01 02:14:01 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2378 個檔；第一層 1 項；指紋 c2fe3f2cbfbbce08
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-12-01 13:29:12 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2378 個檔；第一層 1 項；指紋 c2fe3f2cbfbbce08
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+===== 檢查　2026-12-01 13:33:28 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2378 個檔；第一層 1 項；指紋 e94a8fb2dbe401b4
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+=== 12/04 Sol 認股票 跑前 ===
+===== 檢查　2026-12-04 21:25:13 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-11-23 12:24:12（只記時間，不讀內容）
+plugins/cache：2378 個檔；第一層 1 項；指紋 e94a8fb2dbe401b4
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d
+=== 12/04 Sol 認股票 跑後 ===
+===== 檢查　2026-12-04 21:34:31 =====
+codex 路徑：/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex
+codex --version：codex-cli 0.171.0-alpha.13.2
+config.toml 最後修改：2026-11-23 12:18:54；sha256：a6cea2ec9aaf1512db4845de3920b1c20b85e2b05b9ecf6374a11825d21370cf
+auth.json 最後修改：2026-12-04 21:25:19（只記時間，不讀內容）
+plugins/cache：2394 個檔；第一層 1 項；指紋 de50e05628242c7d
+plugins/cache/openai-curated-remote 底下的外掛：18 個
+skills/.system：53 個檔；第一層 7 項；指紋 4ba4e661cf83f83d

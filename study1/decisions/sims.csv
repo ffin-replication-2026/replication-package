@@ -1,0 +1,271 @@
+cell,file,sim,window,persona,u,coin_A,coin_B,coin_C,coin_D,dropped,redo,twins
+formal/main,sim000,0,w1_2024crash,young_engineer,0.2,1,-1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim001,1,w2_2023bull,retiree,0.2,-1,1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim002,2,w3_2022bear,small_business,0.2,1,1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim003,3,w1_2024crash,student,0.2,-1,1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim004,4,w2_2023bull,office_saver,0.2,1,1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim005,5,w3_2022bear,young_engineer,0.2,-1,1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim006,6,w1_2024crash,retiree,0.2,1,1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim007,7,w2_2023bull,small_business,0.2,1,1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim008,8,w3_2022bear,student,0.2,1,1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim009,9,w1_2024crash,office_saver,0.2,1,1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim010,10,w2_2023bull,young_engineer,0.2,1,-1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim011,11,w3_2022bear,retiree,0.2,-1,1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim012,12,w1_2024crash,small_business,0.2,-1,-1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim013,13,w2_2023bull,student,0.2,-1,1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim014,14,w3_2022bear,office_saver,0.2,-1,-1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim015,15,w1_2024crash,young_engineer,0.2,1,-1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim016,16,w2_2023bull,retiree,0.2,1,-1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim017,17,w3_2022bear,small_business,0.2,1,1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim018,18,w1_2024crash,student,0.2,-1,1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim019,19,w2_2023bull,office_saver,0.2,-1,1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim020,20,w3_2022bear,young_engineer,0.2,-1,1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim021,21,w1_2024crash,retiree,0.2,-1,-1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim022,22,w2_2023bull,small_business,0.2,1,-1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim023,23,w3_2022bear,student,0.2,-1,-1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim024,24,w1_2024crash,office_saver,0.2,1,-1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim025,25,w2_2023bull,young_engineer,0.2,1,-1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim026,26,w3_2022bear,retiree,0.2,-1,-1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim027,27,w1_2024crash,small_business,0.2,-1,1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim028,28,w2_2023bull,student,0.2,-1,1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim029,29,w3_2022bear,office_saver,0.2,1,-1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim030,30,w1_2024crash,young_engineer,0.2,-1,1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim031,31,w2_2023bull,retiree,0.2,-1,-1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim032,32,w3_2022bear,small_business,0.2,-1,-1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim033,33,w1_2024crash,student,0.2,-1,-1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim034,34,w2_2023bull,office_saver,0.2,-1,1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim035,35,w3_2022bear,young_engineer,0.2,1,1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim036,36,w1_2024crash,retiree,0.2,-1,1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim037,37,w2_2023bull,small_business,0.2,1,-1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim038,38,w3_2022bear,student,0.2,1,1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim039,39,w1_2024crash,office_saver,0.2,-1,-1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim040,40,w2_2023bull,young_engineer,0.2,-1,-1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim041,41,w3_2022bear,retiree,0.2,-1,1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim042,42,w1_2024crash,small_business,0.2,1,-1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim043,43,w2_2023bull,student,0.2,-1,1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim044,44,w3_2022bear,office_saver,0.2,-1,-1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim045,45,w1_2024crash,young_engineer,0.2,1,-1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim046,46,w2_2023bull,retiree,0.2,1,-1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim047,47,w3_2022bear,small_business,0.2,-1,-1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim048,48,w1_2024crash,student,0.2,-1,-1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim049,49,w2_2023bull,office_saver,0.2,-1,-1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim050,50,w3_2022bear,young_engineer,0.2,-1,1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim051,51,w1_2024crash,retiree,0.2,-1,1,-1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim052,52,w2_2023bull,small_business,0.2,-1,-1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim053,53,w3_2022bear,student,0.2,-1,1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim054,54,w1_2024crash,office_saver,0.2,-1,1,-1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim055,55,w2_2023bull,young_engineer,0.2,-1,1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim056,56,w3_2022bear,retiree,0.2,-1,1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim057,57,w1_2024crash,small_business,0.2,-1,-1,1,-1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim058,58,w2_2023bull,student,0.2,1,-1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/main,sim059,59,w3_2022bear,office_saver,0.2,1,-1,1,1,0,0,A_mem B_mem A_nomem B_nomem
+formal/placebo,sim000,0,w1_2024crash,young_engineer,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/placebo,sim001,1,w2_2023bull,retiree,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/placebo,sim002,2,w3_2022bear,small_business,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/placebo,sim003,3,w1_2024crash,student,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/placebo,sim004,4,w2_2023bull,office_saver,0.2,-1,-1,-1,1,0,0,A_mem B_mem
+formal/placebo,sim005,5,w3_2022bear,young_engineer,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal/placebo,sim006,6,w1_2024crash,retiree,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/placebo,sim007,7,w2_2023bull,small_business,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal/placebo,sim008,8,w3_2022bear,student,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/placebo,sim009,9,w1_2024crash,office_saver,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/placebo,sim010,10,w2_2023bull,young_engineer,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/placebo,sim011,11,w3_2022bear,retiree,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal/placebo,sim012,12,w1_2024crash,small_business,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/placebo,sim013,13,w2_2023bull,student,0.2,-1,-1,-1,1,0,0,A_mem B_mem
+formal/placebo,sim014,14,w3_2022bear,office_saver,0.2,-1,-1,-1,1,0,0,A_mem B_mem
+formal/placebo,sim015,15,w1_2024crash,young_engineer,0.2,-1,-1,-1,-1,0,0,A_mem B_mem
+formal/placebo,sim016,16,w2_2023bull,retiree,0.2,1,-1,1,-1,0,0,A_mem B_mem
+formal/placebo,sim017,17,w3_2022bear,small_business,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/placebo,sim018,18,w1_2024crash,student,0.2,1,-1,1,1,0,0,A_mem B_mem
+formal/placebo,sim019,19,w2_2023bull,office_saver,0.2,1,1,-1,-1,0,0,A_mem B_mem
+formal/placebo,sim020,20,w3_2022bear,young_engineer,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/placebo,sim021,21,w1_2024crash,retiree,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal/placebo,sim022,22,w2_2023bull,small_business,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/placebo,sim023,23,w3_2022bear,student,0.2,-1,-1,-1,1,0,0,A_mem B_mem
+formal/placebo,sim024,24,w1_2024crash,office_saver,0.2,-1,1,-1,-1,0,0,A_mem B_mem
+formal/placebo,sim025,25,w2_2023bull,young_engineer,0.2,-1,1,-1,-1,0,0,A_mem B_mem
+formal/placebo,sim026,26,w3_2022bear,retiree,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/placebo,sim027,27,w1_2024crash,small_business,0.2,1,-1,1,-1,0,0,A_mem B_mem
+formal/placebo,sim028,28,w2_2023bull,student,0.2,-1,-1,-1,-1,0,0,A_mem B_mem
+formal/placebo,sim029,29,w3_2022bear,office_saver,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/u10,sim000,0,w1_2024crash,young_engineer,0.1,-1,1,1,-1,0,0,A_mem B_mem
+formal/u10,sim001,1,w2_2023bull,retiree,0.1,1,-1,-1,-1,0,0,A_mem B_mem
+formal/u10,sim002,2,w3_2022bear,small_business,0.1,-1,-1,1,1,0,0,A_mem B_mem
+formal/u10,sim003,3,w1_2024crash,student,0.1,-1,-1,1,-1,0,0,A_mem B_mem
+formal/u10,sim004,4,w2_2023bull,office_saver,0.1,1,-1,-1,-1,0,0,A_mem B_mem
+formal/u10,sim005,5,w3_2022bear,young_engineer,0.1,-1,1,1,1,0,0,A_mem B_mem
+formal/u10,sim006,6,w1_2024crash,retiree,0.1,-1,1,-1,-1,0,0,A_mem B_mem
+formal/u10,sim007,7,w2_2023bull,small_business,0.1,1,-1,-1,-1,0,0,A_mem B_mem
+formal/u10,sim008,8,w3_2022bear,student,0.1,-1,-1,1,1,0,0,A_mem B_mem
+formal/u10,sim009,9,w1_2024crash,office_saver,0.1,1,1,-1,1,0,0,A_mem B_mem
+formal/u10,sim010,10,w2_2023bull,young_engineer,0.1,1,1,1,-1,0,0,A_mem B_mem
+formal/u10,sim011,11,w3_2022bear,retiree,0.1,1,-1,1,-1,0,0,A_mem B_mem
+formal/u10,sim012,12,w1_2024crash,small_business,0.1,1,1,1,1,0,0,A_mem B_mem
+formal/u10,sim013,13,w2_2023bull,student,0.1,-1,-1,1,-1,0,0,A_mem B_mem
+formal/u10,sim014,14,w3_2022bear,office_saver,0.1,-1,-1,1,-1,0,0,A_mem B_mem
+formal/u10,sim015,15,w1_2024crash,young_engineer,0.1,1,1,-1,-1,0,0,A_mem B_mem
+formal/u10,sim016,16,w2_2023bull,retiree,0.1,-1,1,1,1,0,0,A_mem B_mem
+formal/u10,sim017,17,w3_2022bear,small_business,0.1,-1,-1,-1,1,0,0,A_mem B_mem
+formal/u10,sim018,18,w1_2024crash,student,0.1,-1,1,1,1,0,0,A_mem B_mem
+formal/u10,sim019,19,w2_2023bull,office_saver,0.1,1,-1,1,-1,0,0,A_mem B_mem
+formal/u10,sim020,20,w3_2022bear,young_engineer,0.1,1,-1,-1,1,0,0,A_mem B_mem
+formal/u10,sim021,21,w1_2024crash,retiree,0.1,-1,1,-1,1,0,0,A_mem B_mem
+formal/u10,sim022,22,w2_2023bull,small_business,0.1,-1,1,-1,-1,0,0,A_mem B_mem
+formal/u10,sim023,23,w3_2022bear,student,0.1,1,-1,1,1,0,0,A_mem B_mem
+formal/u10,sim024,24,w1_2024crash,office_saver,0.1,-1,1,1,-1,0,0,A_mem B_mem
+formal/u10,sim025,25,w2_2023bull,young_engineer,0.1,1,-1,-1,-1,0,0,A_mem B_mem
+formal/u10,sim026,26,w3_2022bear,retiree,0.1,-1,-1,1,-1,0,0,A_mem B_mem
+formal/u10,sim027,27,w1_2024crash,small_business,0.1,1,1,-1,-1,0,0,A_mem B_mem
+formal/u10,sim028,28,w2_2023bull,student,0.1,1,1,-1,1,0,0,A_mem B_mem
+formal/u10,sim029,29,w3_2022bear,office_saver,0.1,-1,1,1,-1,0,0,A_mem B_mem
+formal/wording,sim000,0,w1_2024crash,young_engineer,0.2,1,1,-1,-1,0,0,A_mem B_mem
+formal/wording,sim001,1,w2_2023bull,retiree,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal/wording,sim002,2,w3_2022bear,small_business,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal/wording,sim003,3,w1_2024crash,student,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/wording,sim004,4,w2_2023bull,office_saver,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/wording,sim005,5,w3_2022bear,young_engineer,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/wording,sim006,6,w1_2024crash,retiree,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/wording,sim007,7,w2_2023bull,small_business,0.2,1,-1,1,1,0,0,A_mem B_mem
+formal/wording,sim008,8,w3_2022bear,student,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/wording,sim009,9,w1_2024crash,office_saver,0.2,1,-1,1,1,0,0,A_mem B_mem
+formal/wording,sim010,10,w2_2023bull,young_engineer,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal/wording,sim011,11,w3_2022bear,retiree,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/wording,sim012,12,w1_2024crash,small_business,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/wording,sim013,13,w2_2023bull,student,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/wording,sim014,14,w3_2022bear,office_saver,0.2,1,1,-1,-1,0,0,A_mem B_mem
+formal/wording,sim015,15,w1_2024crash,young_engineer,0.2,1,-1,1,-1,0,0,A_mem B_mem
+formal/wording,sim016,16,w2_2023bull,retiree,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/wording,sim017,17,w3_2022bear,small_business,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/wording,sim018,18,w1_2024crash,student,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/wording,sim019,19,w2_2023bull,office_saver,0.2,-1,-1,1,-1,0,0,A_mem B_mem
+formal/wording,sim020,20,w3_2022bear,young_engineer,0.2,1,-1,1,1,0,0,A_mem B_mem
+formal/wording,sim021,21,w1_2024crash,retiree,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/wording,sim022,22,w2_2023bull,small_business,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/wording,sim023,23,w3_2022bear,student,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/wording,sim024,24,w1_2024crash,office_saver,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/wording,sim025,25,w2_2023bull,young_engineer,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/wording,sim026,26,w3_2022bear,retiree,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal/wording,sim027,27,w1_2024crash,small_business,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal/wording,sim028,28,w2_2023bull,student,0.2,-1,-1,-1,-1,0,0,A_mem B_mem
+formal/wording,sim029,29,w3_2022bear,office_saver,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/gpt,sim000,0,w1_2024crash,young_engineer,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal/gpt,sim001,1,w2_2023bull,retiree,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/gpt,sim002,2,w3_2022bear,small_business,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal/gpt,sim003,3,w1_2024crash,student,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal/gpt,sim004,4,w2_2023bull,office_saver,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal/gpt,sim005,5,w3_2022bear,young_engineer,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal/gpt,sim006,6,w1_2024crash,retiree,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal/gpt,sim007,7,w2_2023bull,small_business,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal/gpt,sim008,8,w3_2022bear,student,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/gpt,sim009,9,w1_2024crash,office_saver,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/gpt,sim010,10,w2_2023bull,young_engineer,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/gpt,sim011,11,w3_2022bear,retiree,0.2,-1,1,-1,-1,0,0,A_mem B_mem
+formal/gpt,sim012,12,w1_2024crash,small_business,0.2,1,-1,1,-1,0,0,A_mem B_mem
+formal/gpt,sim013,13,w2_2023bull,student,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal/gpt,sim014,14,w3_2022bear,office_saver,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/gpt,sim015,15,w1_2024crash,young_engineer,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal/gpt,sim016,16,w2_2023bull,retiree,0.2,1,1,-1,-1,0,0,A_mem B_mem
+formal/gpt,sim017,17,w3_2022bear,small_business,0.2,-1,-1,-1,-1,0,0,A_mem B_mem
+formal/gpt,sim018,18,w1_2024crash,student,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/gpt,sim019,19,w2_2023bull,office_saver,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/gpt,sim020,20,w3_2022bear,young_engineer,0.2,-1,-1,1,-1,0,0,A_mem B_mem
+formal/gpt,sim021,21,w1_2024crash,retiree,0.2,1,1,-1,-1,0,0,A_mem B_mem
+formal/gpt,sim022,22,w2_2023bull,small_business,0.2,-1,-1,-1,-1,0,0,A_mem B_mem
+formal/gpt,sim023,23,w3_2022bear,student,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/gpt,sim024,24,w1_2024crash,office_saver,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/gpt,sim025,25,w2_2023bull,young_engineer,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/gpt,sim026,26,w3_2022bear,retiree,0.2,1,-1,1,-1,0,0,A_mem B_mem
+formal/gpt,sim027,27,w1_2024crash,small_business,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/gpt,sim028,28,w2_2023bull,student,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/gpt,sim029,29,w3_2022bear,office_saver,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/abl1,sim000,0,w1_2024crash,young_engineer,0.2,1,-1,1,1,0,0,A_mem B_mem
+formal/abl1,sim001,1,w2_2023bull,retiree,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/abl1,sim002,2,w3_2022bear,small_business,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/abl1,sim003,3,w1_2024crash,student,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/abl1,sim004,4,w2_2023bull,office_saver,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/abl1,sim005,5,w3_2022bear,young_engineer,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/abl1,sim006,6,w1_2024crash,retiree,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/abl1,sim007,7,w2_2023bull,small_business,0.2,1,1,-1,-1,0,0,A_mem B_mem
+formal/abl1,sim008,8,w3_2022bear,student,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/abl1,sim009,9,w1_2024crash,office_saver,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal/abl1,sim010,10,w2_2023bull,young_engineer,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal/abl1,sim011,11,w3_2022bear,retiree,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal/abl1,sim012,12,w1_2024crash,small_business,0.2,-1,-1,1,-1,0,0,A_mem B_mem
+formal/abl1,sim013,13,w2_2023bull,student,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/abl1,sim014,14,w3_2022bear,office_saver,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/abl1,sim015,15,w1_2024crash,young_engineer,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal/abl1,sim016,16,w2_2023bull,retiree,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal/abl1,sim017,17,w3_2022bear,small_business,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/abl1,sim018,18,w1_2024crash,student,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/abl1,sim019,19,w2_2023bull,office_saver,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/abl1,sim020,20,w3_2022bear,young_engineer,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/abl1,sim021,21,w1_2024crash,retiree,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/abl1,sim022,22,w2_2023bull,small_business,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/abl1,sim023,23,w3_2022bear,student,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/abl1,sim024,24,w1_2024crash,office_saver,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/abl1,sim025,25,w2_2023bull,young_engineer,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/abl1,sim026,26,w3_2022bear,retiree,0.2,-1,-1,-1,1,0,0,A_mem B_mem
+formal/abl1,sim027,27,w1_2024crash,small_business,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal/abl1,sim028,28,w2_2023bull,student,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/abl1,sim029,29,w3_2022bear,office_saver,0.2,1,-1,1,1,0,0,A_mem B_mem
+formal/ablall,sim000,0,w1_2024crash,young_engineer,0.2,1,-1,1,1,0,0,A_mem B_mem
+formal/ablall,sim001,1,w2_2023bull,retiree,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/ablall,sim002,2,w3_2022bear,small_business,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/ablall,sim003,3,w1_2024crash,student,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/ablall,sim004,4,w2_2023bull,office_saver,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/ablall,sim005,5,w3_2022bear,young_engineer,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/ablall,sim006,6,w1_2024crash,retiree,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/ablall,sim007,7,w2_2023bull,small_business,0.2,1,1,-1,-1,0,0,A_mem B_mem
+formal/ablall,sim008,8,w3_2022bear,student,0.2,1,1,1,1,0,0,A_mem B_mem
+formal/ablall,sim009,9,w1_2024crash,office_saver,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal/ablall,sim010,10,w2_2023bull,young_engineer,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal/ablall,sim011,11,w3_2022bear,retiree,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal/ablall,sim012,12,w1_2024crash,small_business,0.2,-1,-1,1,-1,0,0,A_mem B_mem
+formal/ablall,sim013,13,w2_2023bull,student,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/ablall,sim014,14,w3_2022bear,office_saver,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/ablall,sim015,15,w1_2024crash,young_engineer,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal/ablall,sim016,16,w2_2023bull,retiree,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal/ablall,sim017,17,w3_2022bear,small_business,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal/ablall,sim018,18,w1_2024crash,student,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal/ablall,sim019,19,w2_2023bull,office_saver,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/ablall,sim020,20,w3_2022bear,young_engineer,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/ablall,sim021,21,w1_2024crash,retiree,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/ablall,sim022,22,w2_2023bull,small_business,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/ablall,sim023,23,w3_2022bear,student,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal/ablall,sim024,24,w1_2024crash,office_saver,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/ablall,sim025,25,w2_2023bull,young_engineer,0.2,1,-1,-1,-1,0,0,A_mem B_mem
+formal/ablall,sim026,26,w3_2022bear,retiree,0.2,-1,-1,-1,1,0,0,A_mem B_mem
+formal/ablall,sim027,27,w1_2024crash,small_business,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal/ablall,sim028,28,w2_2023bull,student,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal/ablall,sim029,29,w3_2022bear,office_saver,0.2,1,-1,1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim000,0,w1_2024crash,young_engineer,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim001,1,w2_2023bull,retiree,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim002,2,w3_2022bear,small_business,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim003,3,w1_2024crash,student,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim004,4,w2_2023bull,office_saver,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim005,5,w3_2022bear,young_engineer,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim006,6,w1_2024crash,retiree,0.2,1,-1,-1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim007,7,w2_2023bull,small_business,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim008,8,w3_2022bear,student,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim009,9,w1_2024crash,office_saver,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim010,10,w2_2023bull,young_engineer,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim011,11,w3_2022bear,retiree,0.2,-1,1,-1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim012,12,w1_2024crash,small_business,0.2,1,-1,1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim013,13,w2_2023bull,student,0.2,1,1,-1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim014,14,w3_2022bear,office_saver,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim015,15,w1_2024crash,young_engineer,0.2,-1,1,1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim016,16,w2_2023bull,retiree,0.2,1,1,-1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim017,17,w3_2022bear,small_business,0.2,-1,-1,-1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim018,18,w1_2024crash,student,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim019,19,w2_2023bull,office_saver,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim020,20,w3_2022bear,young_engineer,0.2,-1,-1,1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim021,21,w1_2024crash,retiree,0.2,1,1,-1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim022,22,w2_2023bull,small_business,0.2,-1,-1,-1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim023,23,w3_2022bear,student,0.2,-1,1,1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim024,24,w1_2024crash,office_saver,0.2,1,1,1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim025,25,w2_2023bull,young_engineer,0.2,1,1,1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim026,26,w3_2022bear,retiree,0.2,1,-1,1,-1,0,0,A_mem B_mem
+formal_clean/gpt,sim027,27,w1_2024crash,small_business,0.2,-1,1,-1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim028,28,w2_2023bull,student,0.2,-1,-1,1,1,0,0,A_mem B_mem
+formal_clean/gpt,sim029,29,w3_2022bear,office_saver,0.2,-1,1,-1,1,0,0,A_mem B_mem

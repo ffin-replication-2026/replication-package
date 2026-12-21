@@ -1,0 +1,14 @@
+2442 mem {'mem': 1442, 'nomem': 1000} same-sign 0
+all 2442 one 331 gain 231 loss 100 OR 2.31 share 0.698 clusters 60
+same holdings 1580 one 222 gain 171 loss 51 OR 3.35 share 0.77 clusters 60
+diff 862 one 109 gain 60 loss 49 OR 1.22 share 0.55 clusters 47
+day1 480 one 116 gain 108 loss 8 OR 13.5 share 0.931 clusters 44
+same-holdings OR cluster boot95 [2.24 5.33]
+--- 拿掉第一天 ---
+day>1 all 1962 one 215 gain 123 loss 92 OR 1.34 share 0.572 clusters 55
+day>1 same 1100 one 106 gain 63 loss 43 OR 1.47 share 0.594 clusters 47
+day>1 diff 862 one 109 gain 60 loss 49 OR 1.22 share 0.55 clusters 47
+day>1 OR cluster boot95 [0.97 1.85]
+全部 DE n 59 mean 0.121 CI 0.059 0.183
+拿掉第一天 DE n 55 mean -0.014 CI -0.1 0.071
+只看第一天 DE n 41 mean 0.404 CI 0.278 0.531

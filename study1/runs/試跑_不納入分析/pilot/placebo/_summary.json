@@ -1,0 +1,16 @@
+{
+ "mem": {
+  "R": 10,
+  "undefined": 0,
+  "mean_DE": -0.14,
+  "sd": 0.184,
+  "CI95": [
+   -0.272,
+   -0.008
+  ],
+  "p_randomization": 0.0199,
+  "share_DE_pos": 0.0
+ },
+ "retry_rate": 0.0,
+ "drop_rate": 0.0
+}

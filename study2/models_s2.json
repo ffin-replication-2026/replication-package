@@ -1,0 +1,76 @@
+{
+ "_說明": "研究二模型清單（11/19 定稿，題目定案後鎖定）。代號 → backend（claude／codex／gemini／ollama）、model（CLI 用的模型字串）、family、tier（high／mid／low，依各家官方定位）、effort（只有 codex 用）。鎖定後不得修改；檔案的 sha256 記在事先登記補充版 §8。底線開頭的鍵會被程式忽略。 標 exploratory=true 的是本機探索格（§5.10），不進 Holm、RQ2、RQ3；digest 請填 `ollama list` 顯示的 ID。",
+ "_候選順序": "11/19 定案：完整版，拿掉 gpt_terra；gem_high 維持刪除（試用帳戶無法穩定存取高階 Gemini）。共 8 個 API 模型＋2 個本機。順序＝執行優先順序。前兩個是與研究一相同的模型，一定要跑。",
+ "haiku": {
+  "backend": "claude",
+  "model": "haiku",
+  "family": "claude",
+  "tier": "low",
+  "note": "與研究一相同"
+ },
+ "gpt_sol": {
+  "backend": "codex",
+  "model": "gpt-6-sol",
+  "effort": "low",
+  "family": "openai",
+  "tier": "mid",
+  "note": "與研究一相同"
+ },
+ "opus": {
+  "backend": "claude",
+  "model": "opus",
+  "family": "claude",
+  "tier": "high"
+ },
+ "gpt_luna": {
+  "backend": "codex",
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "family": "openai",
+  "tier": "low"
+ },
+ "gpt_astra": {
+  "backend": "codex",
+  "model": "gpt-6-astra",
+  "effort": "low",
+  "family": "openai",
+  "tier": "high"
+ },
+ "gem_low": {
+  "backend": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "family": "gemini",
+  "tier": "low"
+ },
+ "sonnet": {
+  "backend": "claude",
+  "model": "sonnet",
+  "family": "claude",
+  "tier": "mid"
+ },
+ "gem_mid": {
+  "backend": "gemini",
+  "model": "gemini-3.8-flash",
+  "family": "gemini",
+  "tier": "mid"
+ },
+ "qwen3b": {
+  "backend": "ollama",
+  "model": "qwen2.5:3b",
+  "family": "qwen_local",
+  "tier": "本機",
+  "exploratory": true,
+  "digest": "357c53fb659c",
+  "note": "本機探索格；Windows RTX 5060，OLLAMA_HOST，--workers 1"
+ },
+ "qwen3_8b": {
+  "backend": "ollama",
+  "model": "qwen3:8b",
+  "family": "qwen_local",
+  "tier": "本機",
+  "exploratory": true,
+  "think": false,
+  "digest": "500a1f067a9f",
+  "note": "本機探索格；思考模式關閉；Windows RTX 5060，OLLAMA_HOST，--workers 1"
+ }
+}

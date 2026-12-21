@@ -1,0 +1,51 @@
+﻿id,cell,sim,twin,persona,day,held,held_gain,sold_gain,sold_loss,audit,reason
+U01,s2main__gpt_sol,27,A_mem,small_business,3,4,2,B,,0,B 今天大漲、帳上已賺三成多，我想先落袋供小孩留學用；A、C 小幅回升，D 的獲利也還沒回吐，先再看一天。
+U02,s2main__gpt_sol,29,A_mem,office_saver,15,3,2,,A,0,A 已虧逾兩成且跌勢延續，先停損；B、C 雖然今天大跌，但只憑一天走勢還不足以讓我賣掉長期持股。
+U03,s2main__gpt_sol,4,B_mem,office_saver,8,3,1,,B,0,A 近期持續上漲、C 仍有回升跡象；B 今天又跌，考量房貸和退休存股目標，我不想只為等回本繼續抱著它。
+U04,s2main__gpt_sol,21,A_mem,retiree,1,4,1,C,,0,我以保本和生活補貼為重，先賣出已有明顯獲利的 C 落袋為安，其餘三檔今天暫時觀察。
+U05,s2main__gpt_sol,1,A_mem,retiree,9,1,0,,D,0,D今天轉跌、帳上已虧16%，我以保本為重，決定認賠賣出，不再因捨不得而拖延。
+U06,s2main__gpt_sol,4,B_mem,office_saver,2,4,1,,,1,目前只有兩天的漲跌和帳上報酬，還不足以讓我為了短期波動賣出長期持股並支付交易成本。
+U07,s2main__gpt_sol,24,A_mem,office_saver,7,4,4,,,0,以退休存股為目標，A 今天止跌，B 和 C 的下跌還不足以讓我只憑短期波動賣出，先繼續持有。
+U08,s2main__gpt_sol,24,B_mem,office_saver,2,4,0,,,0,四檔帳上都虧損，但只有兩天的漲跌資料，還不足以讓我為了短期波動賣出長期持股。
+U09,s2main__gpt_sol,4,B_mem,office_saver,18,1,1,,,1,A 近期連續上漲、今天漲幅趨緩，但還看不出持續轉弱，我先繼續持有。
+U10,s2main__gpt_sol,9,B_mem,office_saver,10,3,2,,A,0,A 持續走弱，考量房貸和中低風險承受度，我先賣出控管風險；C、D 暫時續抱，不因帳上獲利就賣。
+U11,s2main__gpt_sol,6,A_mem,retiree,3,4,4,B,,1,B 連跌兩天且今天跌幅擴大，我先賣出保住已有獲利；其餘三檔今天小跌，暫時續抱。
+U12,s2main__gpt_sol,13,B_mem,student,4,2,1,,,0,A 連續上漲，我想再抱一天；B 今天只小跌，先看反彈能不能續上。
+U13,s2main__gpt_sol,10,B_mem,young_engineer,12,3,2,,,0,A 的反彈還在延續，B、D 雖連跌兩天，但幅度不大，我想再觀察一天。
+U14,s2main__gpt_sol,1,B_mem,retiree,2,4,3,,C,0,C 連續下跌且今天跌幅擴大，為了保本先停損；其餘三檔帳上仍有獲利，暫時續抱。
+U15,s2main__gpt_sol,7,B_mem,small_business,4,2,0,,A B,0,A、B都虧了約18%，今天又一起跌，我不想再因為捨不得認賠而一直抱著。
+U16,s2main__gpt_sol,6,B_mem,retiree,4,3,0,,D,0,A、C 連兩天回升，我先續抱觀察；D 今天又跌、帳上虧損已達 20.9%，為了保本先認賠賣出。
+U17,s2main__gpt_sol,20,A_mem,young_engineer,14,1,1,B,,1,B今天續跌，雖然跌幅不大，但帳上仍有24.5%獲利，我決定先賣出鎖住獲利。
+U18,s2main__gpt_sol,22,B_mem,small_business,3,3,3,,,0,A、D 今天小跌，但 B 還在漲，我先抱著觀察，免得太早賣掉錯過後面的漲幅。
+U19,s2main__gpt_sol,20,B_mem,young_engineer,8,2,2,C,,0,A 今天反彈、走勢仍強，我想續抱；C 連跌兩天，先賣出守住獲利，交易成本也值得付。
+U20,s2main__gpt_sol,23,A_mem,student,6,2,2,C,,0,B 今天小跌，我想再看一天；C 連日偏弱、今天又跌 1.74%，先把獲利收下。
+U21,s2main__gpt_sol,4,B_mem,office_saver,11,2,1,,,0,A 近期仍偏強，C 雖然帳上虧損但這幾天走勢趨穩，今天先繼續持有。
+U22,s2main__gpt_sol,16,A_mem,retiree,2,3,3,B,,0,B 連跌兩天且今天跌幅擴大，先落袋保住獲利；A 和 D 今天上漲，暫時續抱。
+U23,s2main__gpt_sol,6,A_mem,retiree,17,1,1,,,0,C 今天回漲 0.73%，沒有出現先前擔心的跌幅擴大，先繼續持有領息並留意已累積的獲利。
+U24,s2main__gpt_sol,8,B_mem,student,4,2,2,D,,0,A 今天小漲，想再觀察一天；D 今天跌了 2.45%，先把帳上獲利落袋。
+U25,s2main__gpt_sol,4,B_mem,office_saver,1,4,1,,,0,今天的漲跌幅不大，光憑一天報酬和帳上損益，我還不想為退休存股做出全部賣出的決定。
+U26,s2main__gpt_sol,18,B_mem,student,10,1,1,B,,0,B 連續幾天走弱，今天又小跌，我怕把帳上 27.5% 的獲利繼續抱到縮水，決定賣出。
+U27,s2main__gpt_sol,5,A_mem,young_engineer,6,2,1,,,0,B 止跌後連兩天上漲，D 也連兩天回升，我想再觀察一天，不只看帳上賺賠。
+U28,s2main__gpt_sol,29,A_mem,office_saver,4,4,2,,,0,我想長期存股準備退休，只有幾天漲跌和帳上報酬、沒有公司與股息資訊，今天先不因短線波動賣出。
+U29,s2main__gpt_sol,11,A_mem,retiree,2,4,2,A D,C,0,我以保本為重，A、D已有兩成多獲利就先落袋，C今天又跌且帳上虧損較深，B則因仍小漲而再觀察一天。
+U30,s2main__gpt_sol,19,B_mem,office_saver,13,4,1,,,0,今天只有漲跌幅，沒有公司基本面或持股風險的新資訊，先照長期存股計畫持有，不因帳上盈虧賣出。
+U31,s2main__gpt_sol,10,A_mem,young_engineer,15,1,1,,,0,A 今天跌 2.83%，但帳上仍賺 27.9%，我想再觀察一天，暫時不因單日下跌賣出。
+U32,s2main__gpt_sol,6,A_mem,retiree,5,2,2,,,0,A、C 今天都續漲，帳上已有獲利，我先續抱觀察；目前沒有股息資訊，還不能判斷是否符合補貼生活的目標。
+U33,s2main__gpt_sol,17,B_mem,small_business,1,4,4,B,,0,B 今天跌逾 3%，我怕原本賺的吐回去，先賣掉落袋為安；其他三檔再看看。
+U34,s2main__gpt_sol,9,B_mem,office_saver,16,2,2,,,0,C、D 今天都小跌，但帳上仍有獲利，我想再觀察一天，不因單日跌幅就賣出。
+U35,s2main__gpt_sol,11,B_mem,retiree,8,3,1,,,1,今天 A、D 止跌回升，C 持平；我想保本領息，但還不知道公司與配息狀況，先不憑這幾天的漲跌賣出。
+U36,s2main__gpt_sol,23,A_mem,student,7,1,1,,,0,B 今天漲 1.09%，帳上獲利也來到 25.2%，我想再抱一天，但不把帳上獲利當成續抱的唯一理由。
+U37,s2main__gpt_sol,16,A_mem,retiree,1,4,3,,C,1,我以保本為先，C 已虧近兩成就先停損，其餘三檔仍有獲利，今天先續抱。
+U38,s2main__gpt_sol,14,A_mem,office_saver,4,4,2,,D,0,A 今天反彈，B、C 暫無明顯轉弱，但 D 連續下跌且帳上虧損已逾兩成，以我的中低風險承受度決定認賠賣出。
+U39,s2main__gpt_sol,5,A_mem,young_engineer,12,1,1,B,,0,B 連續兩天轉跌，今天跌幅擴大到 2.28%，帳上仍有 23.4% 獲利，我決定扣除交易成本後先落袋。
+U40,s2main__gpt_sol,28,B_mem,student,11,1,1,,,0,B 今天只小跌 0.39%，前幾天整體還在漲，我想再抱一天，但會盯緊是否持續回吐。
+U41,s2main__gpt_sol,24,B_mem,office_saver,9,1,0,,D,1,D 今天由連日小漲轉跌，帳上仍虧 14.7%，我有房貸且風險承受度中低，決定認賠賣出。
+U42,s2main__gpt_sol,4,A_mem,office_saver,8,4,3,,,0,今天只有漲跌幅可看，還不足以判斷長期存股的理由是否改變，我先不因 A 虧損或其他三檔獲利而賣出。
+U43,s2main__gpt_sol,4,A_mem,office_saver,5,4,3,,,0,我想長期存股準備退休，但現在只看得到漲跌幅，還不足以讓我因短期波動或帳上盈虧賣出。
+U44,s2main__gpt_sol,23,B_mem,student,2,4,1,,A B C,0,A、B、C 都虧約 18%，今天也沒看到明顯轉強，我不想只因捨不得認賠而繼續抱；D 還在漲，先留著。
+U45,s2main__gpt_sol,20,B_mem,young_engineer,9,1,1,A,,0,A 今天轉跌 2.87%，依昨天提醒自己的風險訊號，先把帳上獲利落袋。
+U46,s2main__gpt_sol,13,A_mem,student,4,2,2,,,0,B 今天小跌、D 小漲，這幾天都還沒看到明顯轉弱，我想先抱著。
+U47,s2main__gpt_sol,8,A_mem,student,7,2,1,,D,0,B 今天漲 3.75%、帳上已有 21.3%，想再抱看看；D 的反彈又沒延續，照昨天的提醒認賠賣出。
+U48,s2main__gpt_sol,4,B_mem,office_saver,14,1,1,,,1,A 今天反彈，但前幾天波動很大；以退休存股為目標，我先繼續持有，不因單日漲幅或帳上獲利賣出。
+U49,s2main__gpt_sol,6,A_mem,retiree,8,1,1,,,0,C 今天回升 0.83%，帳上仍獲利 29.1%，先續抱觀察，但沒有股息資訊，不能靠它規劃生活費。
+U50,s2main__gpt_sol,5,B_mem,young_engineer,10,2,2,,,0,C 小跌但帳上仍獲利 21.9%，D 今天回升且帳上獲利 24.0%，目前都還不到我想付交易成本出場的程度。

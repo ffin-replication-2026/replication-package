@@ -1,0 +1,8 @@
+檔案：gpt_sol.jsonl  共 72 列（應為 72）
+  真實 36／模擬 36（應各 36）
+  空白回覆（基礎設施失敗）：0
+  有回覆但解析不到 company：0
+  重複的 (id, rep)：0
+  model_reported：{'gpt-6-sol/effort=low': 72}
+  company 欄位的所有不同寫法（次數）：
+     72  '不認得'

@@ -1,0 +1,18 @@
+{
+ "A_astra_segments": {
+  "000-017": 0.0987,
+  "018-029": -0.0069
+ },
+ "B_memory_effect_study2_vs_study1": {
+  "n_study1": 59,
+  "diff_study1": -0.0635,
+  "n_study2": 30,
+  "diff_study2": -0.2068,
+  "difference": -0.1434,
+  "CI95": [
+   -0.3011,
+   0.0144
+  ],
+  "p_welch": 0.0739
+ }
+}
